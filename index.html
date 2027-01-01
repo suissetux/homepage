@@ -1,0 +1,223 @@
+<!doctype html>
+<!-- Original: SuisseTux, https://github.com/suissetux/suissetux · © 2026 SuisseTux · GPL-3.0-or-later mit Zusatz nach Ziffer 7 (LIZENZ-ZUSATZ.md): Dieser Vermerk muss erhalten bleiben. -->
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SuisseTux, eine freie Linux-Distribution mit eigenem Desktop</title>
+<meta name="description" content="Freies Betriebssystem auf Linux-Basis mit eigenem Desktop, eigenem Installer und eigenen Programmen. Ohne Werbung, ohne Datensammeln.">
+<meta name="theme-color" content="#0D0E1F">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta property="og:title" content="SuisseTux, eine freie Linux-Distribution mit eigenem Desktop">
+<meta property="og:description" content="Freies Betriebssystem auf Linux-Basis mit eigenem Desktop, eigenem Installer und eigenen Programmen. Ohne Werbung, ohne Datensammeln.">
+<meta property="og:image" content="https://suissetux.linux-tools.ch/seite/teilen.jpg">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://suissetux.linux-tools.ch/">
+<link rel="alternate" hreflang="de" href="https://suissetux.linux-tools.ch/">
+<link rel="alternate" hreflang="fr" href="https://suissetux.linux-tools.ch/fr/">
+<link rel="alternate" hreflang="it" href="https://suissetux.linux-tools.ch/it/">
+<link rel="alternate" hreflang="en" href="https://suissetux.linux-tools.ch/en/">
+<link rel="alternate" hreflang="x-default" href="https://suissetux.linux-tools.ch/en/">
+<link rel="icon" href="seite/logo.svg" type="image/svg+xml">
+<link rel="preload" href="seite/Figtree-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="seite/seite.css">
+</head>
+<body>
+<a class="sprung" href="#philosophie">Zum Inhalt</a>
+
+<header class="nacht" id="anfang">
+  <div class="himmel">
+    <div class="worte">
+      <p class="name"><b>Suisse</b><strong>Tux</strong></p>
+      <h1>Ein Desktop zum Ankommen</h1>
+      <p>SuisseTux ist ein freies Betriebssystem aus der Schweiz für den PC, basierend auf Debian Trixie mit Backports. Es baut auf einem aktuellen KWin auf, dem Fenstermanager von KDE Plasma, und der gesamte Desktop wurde grösstenteils in Rust neu entwickelt.</p>
+      <p>Das Design wurde bewusst an bekannte und vertraute Oberflächen angepasst, und neue Elemente wurden auf modernere Art neu entwickelt.</p>
+      <p class="ohne">Keine Werbung, kein Konto und keine Datensammlung.</p>
+      <p class="knoepfe-reihe"><a class="knopf voll" href="https://github.com/suissetux/suissetux">Quelltext auf GitHub</a><a class="knopf" href="#philosophie">Philosophie</a></p>
+    </div>
+    <img class="mond" src="seite/logo-aufgang.svg" alt="" width="420" height="420">
+  </div>
+</header>
+
+<main>
+<section id="philosophie" class="philosophie">
+  <div class="kopf">
+    <h2>Unsere Philosophie</h2>
+    <p class="satz">Ein PC soll vertraut sein, gut aussehen und einfach funktionieren.</p>
+  </div>
+  <div class="spalte">
+    <h3>Was SuisseTux ist</h3>
+    <p>SuisseTux ist ein privates Hobbyprojekt auf der Basis von Debian mit aktivierten Backports: ein bewährtes Fundament, dazu neuere Kernel und Grafiktreiber für aktuelle Hardware. Der Desktop ist eine eigene Entwicklung, zum grössten Teil in Rust geschrieben. Darunter arbeitet KWin, der Fenstermanager von KDE Plasma, in einer aktuellen und getesteten Fassung.</p>
+    <h3>Für wen es gedacht ist</h3>
+    <p>SuisseTux richtet sich an alle, die einen modernen, schönen Desktop mit vertrautem Aufbau möchten. Startmenü, Taskleiste und Einstellungen sind dort, wo man sie erwartet. Umsteigern nimmt das System vieles ab: Es erkennt die Hardware, richtet den Grafiktreiber ein, findet Drucker und Scanner im Netz und erklärt in einem Rundgang, was anders heisst als gewohnt.</p>
+    <h3>Was uns wichtig ist</h3>
+    <dl>
+      <div><dt>Das Passwort geht immer</dt><dd>AppArmor und Firewall sind ab Werk an, Secure Boot und Verschlüsselung werden unterstützt. Fällt ein Schlüssel oder Fingerabdruck aus, genügt das Passwort.</dd></div>
+      <div><dt>Zurück geht es auch</dt><dd>Mit Btrfs entsteht vor jedem Systemupdate ein Snapshot. Geht etwas schief, kehren Sie zum letzten guten Stand zurück. Ihre Dateien bleiben, wie sie sind.</dd></div>
+      <div><dt>Schnell und flüssig</dt><dd>HDR und variable Bildrate (VRR, etwa FreeSync) sind eingebaut. Sie lassen sich in den Einstellungen einschalten, wenn Bildschirm und Grafikkarte sie beherrschen.</dd></div>
+      <div><dt>Ihr PC gehört Ihnen</dt><dd>Keine Werbung, kein Kontozwang, keine Telemetrie. Zusätzliche Funktionen sind freiwillig.</dd></div>
+    </dl>
+    <h3>Ehrlich gesagt</h3>
+    <p>SuisseTux wird mithilfe künstlicher Intelligenz entwickelt, auch grosse Teile des Programmcodes. Ideen, Gestaltung und Entscheide kommen von Menschen. Geprüft wird mit automatischen Tests, in virtuellen Maschinen und auf echter Hardware. Trotzdem bleibt es ein Hobbyprojekt ohne Firma, ohne Garantie und ohne zugesicherten Support. Sichern Sie wichtige Daten, und melden Sie uns Fehler: So wird SuisseTux besser.</p>
+  </div>
+</section>
+
+<section id="desktop" class="desktop">
+  <div class="mitte">
+    <h2>Der Desktop</h2>
+    <p>Taskleiste, Startmenü, Mitteilungen und Einstellungen sind für SuisseTux geschrieben. Darunter arbeitet KWin, der Fenstermanager von KDE, in einer aktuellen und geprüften Fassung.</p>
+  </div>
+  <div class="ansicht">
+    <input type="radio" name="d" id="d-hell" checked><input type="radio" name="d" id="d-dunkel">
+    <div class="schalter"><label for="d-hell">Hell</label><label for="d-dunkel">Dunkel</label></div>
+    <div class="schirm"><img class="a-hell" src="seite/de/desktop-hell.webp" width="2400" height="1350" alt="Der Desktop von SuisseTux mit offenem Startmenü vor den SuisseTux-Bergen"><img class="a-dunkel" src="seite/de/desktop-dunkel.webp" width="2400" height="1350" alt="Der Desktop von SuisseTux mit offenem Startmenü vor den SuisseTux-Bergen"></div>
+  </div>
+  <div class="paar">
+    <ul class="punkte"><li>Sieben Designs, jedes hell und dunkel, jedes mit eigenem Hintergrundbild</li><li>Zwei Symbolsätze, Ordner in Farben nach Wahl, Glas für Leisten und Menüs als Option</li><li>Fenster an den Rand ziehen, Anordnung wählen, fertig</li><li>HDR und variable Bildrate für Desktop und Spiele getrennt einstellbar</li></ul>
+    <img class="fensterbild" src="seite/de/aussehen.webp" width="1121" height="821" alt="Einstellungen, Seite „Aussehen“: sieben Designs, hell oder dunkel, Glas und Symbole">
+  </div>
+</section>
+
+<section id="spielen" class="spielen">
+  <div class="spiel-raster">
+    <div>
+      <h2>Spielen mit Steam und Proton</h2>
+      <p>Steam ist vorinstalliert und kommt direkt von Valve. Dank Proton laufen auch viele Spiele, die für Windows gemacht sind. Den Unterschied macht die Grundlage: SuisseTux setzt auf ein aktuelles KWin. Bei Systemen auf der Basis von Debian ist das kaum verbreitet.</p>
+      <div class="fassungen"><p class="alt"><span>KWin in Debian 13</span><b>6.3</b></p><p class="neu"><span>KWin in SuisseTux</span><b>6.8</b></p></div>
+    </div>
+    <dl>
+      <div><dt>HDR und variable Bildrate</dt><dd>Für Spiele getrennt vom Desktop einstellbar, wenn Bildschirm und Grafikkarte sie beherrschen.</dd></div>
+      <div><dt>Auf NVIDIA getestet</dt><dd>Auf einer aktuellen Grafikkarte von NVIDIA gut getestet. Der Treiber kommt direkt vom Hersteller, dazu gibt es eigene Anpassungen für DLSS, HDR und den Shader-Cache.</dd></div>
+      <div><dt>AMD und Intel</dt><dd>Mesa und Kernel kommen aus den Backports und sind deutlich neuer als im Grundsystem von Debian 13.</dd></div>
+      <div><dt>GameMode</dt><dd>Ist schon installiert und gibt einem Spiel auf Wunsch den Vorrang, solange es läuft.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="programme" class="see">
+  <div class="mitte">
+    <h2>Eigene Programme</h2>
+    <p>Kleine Programme für den Alltag, die zusammenpassen. Wählen Sie eines aus.</p>
+  </div>
+  <div class="programme">
+    <input type="radio" name="p" id="p-kal" checked><input type="radio" name="p" id="p-scan"><input type="radio" name="p" id="p-rech"><input type="radio" name="p" id="p-netz"><input type="radio" name="p" id="p-will">
+    <div class="auswahl">
+      <label for="p-kal"><img src="seite/kalender.svg" alt="" width="48" height="48"><span>SuiCalendar</span></label>
+      <label for="p-scan"><img src="seite/scanner.svg" alt="" width="48" height="48"><span>Sui-Scanner</span></label>
+      <label for="p-rech"><img src="seite/rechner.svg" alt="" width="48" height="48"><span>Sui-Calc</span></label>
+      <label for="p-netz"><img src="seite/netz.svg" alt="" width="48" height="48"><span>Netzlaufwerk verbinden</span></label>
+      <label for="p-will"><img src="seite/willkommen.svg" alt="" width="48" height="48"><span>Willkommen</span></label>
+    </div>
+    <div class="tafeln">
+      <figure class="t-kal"><img class="fensterbild" src="seite/de/kalender.webp" width="1202" height="821" alt="SuiCalendar in der Wochenansicht"><figcaption>Kalender und Aufgaben mit Woche, Monat und Agenda. Erinnerungen kommen auch, wenn das Fenster zu ist.</figcaption></figure>
+      <figure class="t-scan"><img class="fensterbild" src="seite/de/scanner.webp" width="1292" height="841" alt="Sui-Scanner vor dem ersten Scan"><figcaption>Scannt über USB und Netz, auch vom Einzug und beidseitig. Erkennt Text und speichert durchsuchbare PDF.</figcaption></figure>
+      <figure class="t-rech"><img class="fensterbild" src="seite/de/rechner.webp" width="473" height="751" alt="Sui-Calc in der Ansicht „Standard“"><figcaption>Rechner mit Standard, wissenschaftlich, Programmierer und Einheiten.</figcaption></figure>
+      <figure class="t-netz"><img class="fensterbild" src="seite/de/netz.webp" width="562" height="560" alt="Fenster „Netzlaufwerk verbinden“ mit gefundenen Computern und ihren Freigaben"><figcaption>Zeigt Computer und NAS im Netzwerk samt ihren freigegebenen Ordnern. Anklicken, verbinden, fertig, auf Wunsch mit Symbol auf dem Desktop.</figcaption></figure>
+      <figure class="t-will"><img class="fensterbild" src="seite/de/willkommen.webp" width="1142" height="821" alt="Fenster „SuisseTux-Willkommen“ mit dem Logo über den SuisseTux-Bergen und der Begrüssung „Schön, dass Sie da sind“"><figcaption>Zeigt neuen Benutzern in zwei Minuten, wo was ist, und erklärt Umsteigern, was unter Windows anders heisst.</figcaption></figure>
+    </div>
+  </div>
+  <p class="mitte klein">Ebenfalls dabei: Sui-Software zum Installieren und Aktualisieren von Programmen und Sui-Systeminfo mit Auslastung und Geräten. Als Dateimanager dient Dolphin von KDE.</p>
+</section>
+
+<section id="zurueck" class="paar umgekehrt">
+  <div class="text">
+    <h2>Wenn ein Update schiefgeht</h2>
+    <p>Vor jedem Update des Systems hält SuisseTux den heutigen Stand fest. Das braucht kaum Platz und keine Zeit.</p>
+    <ol class="weg">
+      <li><h3>Stand wählen</h3><p>Im Bootmenü oder in den Einstellungen. Sechs Stände bleiben, dazu der Zustand gleich nach der Installation.</p></li>
+      <li><h3>Ausprobieren</h3><p>Der frühere Stand startet zur Probe. Gefällt er nicht, genügt ein Neustart.</p></li>
+      <li><h3>Behalten</h3><p>Erst dieser Klick macht ihn dauerhaft. Ihre Dateien und Ihr Passwort bleiben in jedem Fall, wie sie sind.</p></li>
+    </ol>
+  </div>
+  <img class="fensterbild" src="seite/de/wiederherstellung.webp" width="1121" height="821" alt="Einstellungen, Seite „Wiederherstellung“ mit früheren Ständen und dem Werkzustand">
+</section>
+
+<section id="schutz" class="schutz">
+  <div class="mitte">
+    <h2>Geschützt, ohne sich auszusperren</h2>
+    <p>Mehrere Schutzschichten sind ab Werk an. Eine Regel steht über allen: Das Passwort geht immer, auch wenn der Schlüssel verloren ist oder der Finger nicht erkannt wird.</p>
+  </div>
+  <div class="schutz-raster">
+    <img class="fensterbild" src="seite/de/sicherheit.webp" width="1121" height="821" alt="Einstellungen, Seite „Benutzer und Sicherheit“ mit Firewall, AppArmor, Verschlüsselung und Secure Boot">
+    <dl>
+      <div><dt>Secure Boot</dt><dd>Funktioniert eingeschaltet und ausgeschaltet. Braucht eine Grafikkarte eine einmalige Bestätigung, zeigt der Installer Schritt für Schritt, was zu tun ist.</dd></div>
+      <div><dt>Verschlüsselung</dt><dd>Das ganze Laufwerk mit LUKS2, auf Wunsch schon bei der Installation.</dd></div>
+      <div><dt>Sicherheitsschlüssel</dt><dd>Laufwerk entsperren mit einem FIDO2-Schlüssel, mit Berührung, PIN oder Finger.</dd></div>
+      <div><dt>Fingerabdruck</dt><dd>Für Anmeldung, Sperrbildschirm und Bestätigungen, wenn ein passender Sensor da ist.</dd></div>
+      <div><dt>Schutzprofile</dt><dd>AppArmor begrenzt, worauf unsere Programme zugreifen dürfen.</dd></div>
+      <div><dt>Firewall und Werbeschutz</dt><dd>Beide sind ab Werk an. Der Werbeschutz sperrt bekannte Adressen von Werbung und Trackern für alle Programme und lässt sich mit einem Klick abschalten.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="technik" class="technik">
+  <h2>Technik</h2>
+  <table>
+    <tr><th scope="row">Grundlage</th><td>Pakete von Debian 13 mit neuerer Hardware-Unterstützung aus den Backports</td></tr>
+    <tr><th scope="row">Kernel</th><td>Linux aus den Backports, dazu der Kernel von Debian 13 als Notkernel</td></tr>
+    <tr><th scope="row">Dateisystem</th><td>Btrfs mit früheren Ständen, oder ext4 mit Timeshift</td></tr>
+    <tr><th scope="row">Grafik</th><td>AMD, Intel und NVIDIA. Der Installer erkennt die Karte und richtet den Treiber ein</td></tr>
+    <tr><th scope="row">Programme</th><td>Systempakete, Flatpak und AppImage aus einem Programm</td></tr>
+    <tr><th scope="row">Sprachen</th><td>Deutsch, Französisch, Italienisch und Englisch, samt Rechtschreibung</td></tr>
+    <tr><th scope="row">Spiele</th><td>Steam und GameMode sind vorinstalliert</td></tr>
+  </table>
+  <h3 class="bedarf">Was Ihr PC braucht</h3>
+  <table class="drei">
+    <thead><tr><td></td><th scope="col">Mindestens</th><th scope="col">Empfohlen</th></tr></thead>
+    <tbody>
+    <tr><th scope="row">Prozessor</th><td>4 Kerne, 64 Bit, AMD oder Intel</td><td>8 Kerne</td></tr>
+    <tr><th scope="row">Arbeitsspeicher</th><td>4 GB</td><td>8 GB oder mehr</td></tr>
+    <tr><th scope="row">Laufwerk</th><td>SATA-SSD mit 60 GB</td><td>NVMe-SSD mit 150 GB oder mehr</td></tr>
+    <tr><th scope="row">Grafik</th><td>AMD, Intel oder NVIDIA</td><td>AMD, Intel oder NVIDIA mit aktuellem Treiber</td></tr>
+    <tr><th scope="row">Start</th><td>UEFI</td><td>UEFI mit Secure Boot</td></tr>
+    </tbody>
+  </table>
+</section>
+</main>
+
+<div class="tal" id="stand">
+  <div class="fenster worte">
+    <div class="leiste"><img src="seite/logo.svg" alt="" width="18" height="18"><span>SuisseTux</span><i class="knoepfe" aria-hidden="true"></i></div>
+    <div class="inhalt">
+      <h2>Stand des Projekts</h2>
+      <p>SuisseTux ist ein privates Hobbyprojekt und noch in Arbeit. Eine ISO zum Herunterladen gibt es hier noch nicht: Zuerst muss sie sich auf echter Hardware im Alltag bewähren.</p>
+      <ul class="punkte"><li>Der Quelltext ist öffentlich und darf verwendet, verändert und geforkt werden, solange der Herkunftsvermerk bleibt.</li><li>Installierte Systeme holen ihre Updates unterschrieben von update.linux-tools.ch.</li><li>Fehler und Vorschläge nehmen wir auf GitHub entgegen.</li></ul>
+      <p class="knoepfe-reihe"><a class="knopf voll" href="https://github.com/suissetux/suissetux/issues">Fehler melden</a><a class="knopf" href="https://github.com/suissetux/suissetux">Quelltext</a></p>
+    </div>
+  </div>
+</div>
+
+<section id="hinweise" class="hinweise">
+  <h2>Privates Hobbyprojekt, keine Haftung</h2>
+  <p class="satz">SuisseTux ist ein privates Hobbyprojekt. Sie benutzen es auf eigene Gefahr. Jede Haftung wird abgelehnt, soweit es das Gesetz erlaubt.</p>
+  <div class="recht">
+<div><h3>Ein freies Hobby-Projekt</h3><p>SuisseTux ist ein Hobby-Projekt. Es entsteht in der Freizeit, kostet nichts und verfolgt keine geschäftlichen Ziele. Hinter SuisseTux steht keine Firma. Es gibt keinen Anspruch auf Hilfe, auf Fehlerbehebung, auf Updates oder darauf, dass das Projekt weitergeführt wird.</p></div><div><h3>Nutzung auf eigene Gefahr</h3><p>Sie verwenden SuisseTux auf eigene Gefahr. Sie erhalten es so, wie es ist, ohne jede Gewähr: weder für Fehlerfreiheit, Sicherheit und Verfügbarkeit noch dafür, dass es sich für einen bestimmten Zweck eignet oder mit Ihren Geräten funktioniert.</p></div><div><h3>Keine Haftung</h3><p>Soweit es das Gesetz erlaubt, haften weder das Projekt SuisseTux noch die Personen, die es entwickeln oder daran mitwirken, auch nicht persönlich oder namentlich. Das gilt für direkte und indirekte Schäden jeder Art, zum Beispiel für verlorene oder beschädigte Daten, Schäden an Geräten, Ausfälle, Sicherheitslücken, entgangenen Gewinn, Folgeschäden und Ansprüche Dritter. Es gilt unabhängig vom Rechtsgrund.</p><p>Ein Fehler ist keine Absicht: Aus Fehlern, Ausfällen oder Schäden lässt sich keine schädliche Absicht ableiten. Eine Haftung, die das Gesetz zwingend vorschreibt, bleibt bestehen. Ist ein Punkt dieser Hinweise ungültig, gelten die übrigen weiterhin.</p></div>
+  </div>
+  <details><summary>Alle Hinweise lesen, wie im Installer</summary>
+<h3>Ein freies Hobby-Projekt</h3><p>SuisseTux ist ein Hobby-Projekt. Es entsteht in der Freizeit, kostet nichts und verfolgt keine geschäftlichen Ziele. Hinter SuisseTux steht keine Firma. Es gibt keinen Anspruch auf Hilfe, auf Fehlerbehebung, auf Updates oder darauf, dass das Projekt weitergeführt wird.</p><h3>Keine Verbindung zu Unternehmen</h3><p>SuisseTux gehört zu keinem Unternehmen und arbeitet mit keinem zusammen. Das gilt auch für Microsoft, Apple, Google, NVIDIA, AMD, Intel und alle anderen Hersteller, deren Namen im System vorkommen. Keines dieser Unternehmen hat SuisseTux geprüft, empfohlen oder unterstützt.</p><p>SuisseTux baut auf freier Software und auf Paketen von Debian auf, ist aber nicht Debian und gehört nicht zum Debian-Projekt. Alle Namen und Marken gehören ihren Inhabern. Sie stehen nur da, um Geräte, Programme und Systeme zu bezeichnen.</p><h3>Nutzung auf eigene Gefahr</h3><p>Sie verwenden SuisseTux auf eigene Gefahr. Sie erhalten es so, wie es ist, ohne jede Gewähr: weder für Fehlerfreiheit, Sicherheit und Verfügbarkeit noch dafür, dass es sich für einen bestimmten Zweck eignet oder mit Ihren Geräten funktioniert.</p><p>SuisseTux wird mit Sorgfalt und nach bestem Wissen entwickelt. Trotzdem machen Menschen Fehler, und jede Software enthält welche. SuisseTux ist nicht für Einsätze gedacht, bei denen ein Fehler Menschen gefährden oder grosse Schäden verursachen kann, etwa in der Medizin, im Verkehr oder bei der Steuerung von Anlagen.</p><h3>Keine Haftung</h3><p>Soweit es das Gesetz erlaubt, haften weder das Projekt SuisseTux noch die Personen, die es entwickeln oder daran mitwirken, auch nicht persönlich oder namentlich. Das gilt für direkte und indirekte Schäden jeder Art, zum Beispiel für verlorene oder beschädigte Daten, Schäden an Geräten, Ausfälle, Sicherheitslücken, entgangenen Gewinn, Folgeschäden und Ansprüche Dritter. Es gilt unabhängig vom Rechtsgrund.</p><p>Ein Fehler ist keine Absicht: Aus Fehlern, Ausfällen oder Schäden lässt sich keine schädliche Absicht ableiten. Eine Haftung, die das Gesetz zwingend vorschreibt, bleibt bestehen. Ist ein Punkt dieser Hinweise ungültig, gelten die übrigen weiterhin.</p><h3>Ihre Verantwortung</h3><p>Für Ihre Sicherheit, Ihren Datenschutz und Ihre Daten sind Sie selbst verantwortlich.</p><p>• Die Installation löscht das gewählte Laufwerk. Das lässt sich nicht rückgängig machen.</p><p>• Sichern Sie Ihre Daten vor der Installation und danach regelmässig, und zwar ausserhalb dieses PCs. Frühere Stände des Systems ersetzen keine Datensicherung.</p><p>• Bewahren Sie Ihre Passwörter sicher auf. Ohne Passwort oder eingerichteten Sicherheitsschlüssel sind verschlüsselte Daten verloren. Niemand kann sie zurückholen, auch wir nicht: Es gibt keine Hintertür.</p><p>• Installieren Sie Updates und halten Sie sich an die Gesetze Ihres Landes.</p><h3>Datenschutz</h3><p>Die Programme von SuisseTux sammeln und senden keine Nutzungsdaten. Beim Laden von Programmen und Updates sehen die jeweiligen Server Ihre IP-Adresse, wie bei jedem Abruf im Internet. Welche Daten Programme und Dienste anderer Anbieter bearbeiten, bestimmen diese Anbieter.</p><h3>Programme anderer Anbieter</h3><p>Zum System gehören Programme und Treiber anderer Anbieter, darunter auch solche, die keine freie Software sind. Für sie gelten die Lizenzen und Bedingungen dieser Anbieter.</p><h3>Freie Software mit Herkunftsvermerk</h3><p>Die eigenen Programme von SuisseTux sind freie Software unter der GNU General Public License, Version 3 oder neuer. Sie dürfen sie verwenden, weitergeben, verändern und eigene Fassungen daraus machen.</p><p>Bedingung ist, dass der Vermerk auf die Originalquelle SuisseTux (github.com/suissetux/suissetux) immer erhalten bleibt und veränderte Fassungen als solche gekennzeichnet sind. Wer den Vermerk entfernt, verliert diese Rechte.</p>
+  </details>
+</section>
+
+<footer>
+  <p>SuisseTux baut auf Paketen von Debian auf, ist aber nicht Debian. Es gehört nicht zum Debian-Projekt und wird von dort weder unterstützt noch geprüft. Alle genannten Namen und Marken gehören ihren Inhabern.</p>
+  <p>Eigene Programme: GPL-3.0-or-later mit Zusatz. Privates Hobbyprojekt: Benutzung auf eigene Gefahr, ohne Gewähr und ohne Haftung. Diese Seite setzt keine Cookies und lädt nichts von anderen Adressen. Sie liegt bei GitHub Pages.</p>
+  <p class="verweise"><a href="#hinweise">Hinweise</a><a href="https://github.com/suissetux/suissetux">Quelltext</a><a href="https://github.com/suissetux/suissetux/blob/main/LIZENZ-ZUSATZ.md">Lizenz und Herkunftsvermerk</a><a href="https://github.com/suissetux/updates">Paketquelle</a></p>
+  <p>Original: SuisseTux, https://github.com/suissetux/suissetux</p>
+</footer>
+
+<nav class="taskleiste" aria-label="SuisseTux">
+  <a href="#anfang"><img src="seite/logo.svg" alt="" width="30" height="30"><span>Anfang</span></a>
+  <a href="#philosophie"><img src="seite/philosophie.svg" alt="" width="30" height="30"><span>Philosophie</span></a>
+  <a href="#desktop"><img src="seite/desktop.svg" alt="" width="30" height="30"><span>Desktop</span></a>
+  <a href="#spielen"><img src="seite/spielen.svg" alt="" width="30" height="30"><span>Spielen</span></a>
+  <a href="#programme"><img src="seite/programme.svg" alt="" width="30" height="30"><span>Programme</span></a>
+  <a href="#zurueck"><img src="seite/zurueck.svg" alt="" width="30" height="30"><span>Wiederherstellung</span></a>
+  <a href="#schutz"><img src="seite/schutz.svg" alt="" width="30" height="30"><span>Sicherheit</span></a>
+  <a href="#technik"><img src="seite/technik.svg" alt="" width="30" height="30"><span>Technik</span></a>
+  <a href="#stand"><img src="seite/stand.svg" alt="" width="30" height="30"><span>Stand</span></a>
+  <details class="sprachen"><summary aria-label="Sprache">DE</summary><div><a href="./" lang="de" aria-current=page>Deutsch</a><a href="fr/" lang="fr">Français</a><a href="it/" lang="it">Italiano</a><a href="en/" lang="en">English</a></div></details>
+</nav>
+<script src="seite/seite.js" defer></script>
+</body>
+</html>
